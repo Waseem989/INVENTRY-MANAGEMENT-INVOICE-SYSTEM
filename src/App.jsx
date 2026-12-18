@@ -14,7 +14,7 @@ import Navbar from "./component/Navbar";
 function App() {
   return (
     <BrowserRouter>
-      <div className="min-h-screen bg-[#191d29]">
+      <div className="min-h-screen bg-[#010618fa]">
         <Navbar />
 
         {/* Application Pages */}

@@ -3,11 +3,11 @@ import { Link, NavLink } from "react-router-dom";
 
 const Navbar = () => {
   return (
-    <nav className="bg-[#1f2937] p-4">
+    <nav className="bg-[#dee2e9] p-4">
       <div className="container mx-auto flex items-center justify-between">
 
         {/* Logo */}
-        <div className="text-lg font-semibold text-white">
+        <div className="text-lg font-semibold text-black">
           Inventory Management
         </div>
 

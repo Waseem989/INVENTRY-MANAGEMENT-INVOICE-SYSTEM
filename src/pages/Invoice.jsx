@@ -277,7 +277,7 @@ function Invoice() {
           <h1 className="text-2xl font-bold text-white">InVoice Overview</h1>
 
           <p className="mt-1 text-xs text-gray-400">
-            Monitor your sales Invoice, products nventory.
+            Monitor your sales Invoice, products nventory performance.
           </p>
         </div>
         <button onClick={() => setShowInvoiceList((value) => !value)} className="rounded-lg border border-blue-500/40 bg-blue-500/10 px-4 py-2.5 text-xs font-semibold text-blue-300 transition hover:bg-blue-500/20">
