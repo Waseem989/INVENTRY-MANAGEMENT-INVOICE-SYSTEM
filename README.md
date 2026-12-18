@@ -2,7 +2,9 @@ Inventory Management System
 A React-based inventory management dashboard built with Vite and Tailwind CSS. The project includes product management, invoice generation, invoice editing, and dashboard sales summaries using sample/mock data.
 Features
 
-[Inventory Management System](src/assets/inventry.png)
+## 📸 Project Screenshot
+
+![Inventory Management System](./src/assets/inventry.png)
 Dashboard: View inventory and sales summary information, charts, and invoice records.
 Products: View and manage the product catalogue, including product details, stock quantity, purchase price, and selling price.
 Invoices: Create invoices from available products and view generated invoices.
