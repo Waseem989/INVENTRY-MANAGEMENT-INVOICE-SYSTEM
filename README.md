@@ -4,8 +4,8 @@ Features
 
 ## 📸 Project Screenshot
 <img
-  src="./public/inventry.png"
-  alt="Waseem Ashraf - 3D Developer Portfolio"
+  src="public/inventry.png"
+  alt=" "
   width="100%"
 />
 
