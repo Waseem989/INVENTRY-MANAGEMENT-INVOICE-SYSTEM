@@ -3,7 +3,12 @@ A React-based inventory management dashboard built with Vite and Tailwind CSS. T
 Features
 
 ## 📸 Project Screenshot
-![Uploading inventry.png…]()
+<img
+  src="./public/inventry.png"
+  alt="Waseem Ashraf - 3D Developer Portfolio"
+  width="100%"
+/>
+
 
 Dashboard: View inventory and sales summary information, charts, and invoice records.
 Products: View and manage the product catalogue, including product details, stock quantity, purchase price, and selling price.
