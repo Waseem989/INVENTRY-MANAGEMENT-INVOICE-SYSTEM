@@ -3,7 +3,7 @@ A React-based inventory management dashboard built with Vite and Tailwind CSS. T
 Features
 
 ## 📸 Project Screenshot
-<img width="918" height="458" alt="image" src="public/inventry.png"
+<img width="918" height="458" alt="image" src="/public/inventry.png"
   alt=" " />
 
 <img
